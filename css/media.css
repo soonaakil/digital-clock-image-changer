@@ -1,0 +1,43 @@
+@media (min-width: 200px) and (max-width: 890px) {
+    .container {
+        z-index: 1;
+    }
+    .container nav {
+        display: none;
+    }
+    .container .logo {
+        text-align: center;
+    }
+    .js-items {
+        flex-direction: column;
+        gap: 27px;
+        height: 700px;
+        width: 100%;
+    }
+    .container-clock h3 {
+        font-size: 16px;
+    }
+    .container-clock .clock {
+        width: 200px;
+        height: 70px;
+    }
+    .container-image .Tag-Line h1 {
+        font-size: 16px;
+    }
+    .container-footer {
+        padding-top: 21px;
+        flex-direction: column;
+    }
+    .container-footer .brandInfo {
+        width: 250px;
+    }
+    .container-footer .brandInfo p {
+        font-size: 12px;
+    }
+    .container-footer .brandLinks {
+        /* flex-wrap: wrap; */
+        gap: 21px;
+        flex-direction: column;
+        justify-content: center;
+    }
+}

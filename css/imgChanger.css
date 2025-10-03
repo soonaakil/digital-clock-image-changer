@@ -1,0 +1,81 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+} */
+.container-image {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 21px;
+    /* background: linear-gradient(135deg, #2C3E50 0%, #4CA1AF 100%);   */
+    /* border: 2px solid red; */
+}
+.container-image .Tag-Line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, #00FFB2, #0062FF);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+.container-image .Tag-Line h1 {
+    font-size: 41px;
+    font-weight: 700;
+}
+
+.container-image .banners {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+    /* border: 2px solid red; */
+    max-width: 350px;
+    max-height: 400px;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    /* border: 2px solid #fff; */
+    border: 2px solid #00FFB2;
+    border-radius: 27px;
+    overflow: hidden;
+}
+.container-image .banners img {
+    height: 100%;
+    width: 100%;
+    /* object-fit: cover; */
+    object-fit: fill;
+}
+/* .container-image .banners .ban2 {
+    display: none;
+} */
+
+.container-image .Change {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #5b2e91 0%, #2a7f62 100%);
+    /* border: 1px solid red; */
+    /* width: 100px; */
+    border-radius: 21px;
+    /* border: 2px solid #fff; */
+    border: 2px solid #00FFB2;
+}
+.container-image .Change button {
+    cursor: pointer;
+    padding: 7px 51px;
+    font-size: 27px;
+    font-weight: 600;
+    /* background: linear-gradient(45deg, #ff9a9e 0%, #fad0c4 100%);   */
+    background: linear-gradient(90deg, #00FFB2, #0062FF);
+    -webkit-background-clip: text;
+    color: transparent;
+    /* border: 1px solid #fff; */
+    text-transform: uppercase;
+    border: none;
+}
+

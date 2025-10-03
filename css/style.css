@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background: linear-gradient(135deg, #2C3E50 0%, #4CA1AF 100%);
+}
+.container {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: linear-gradient(135deg, #2C3E50 0%, #4CA1AF 100%);
+    padding: 10px 27px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.21);
+}
+.container .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+    background: linear-gradient(45deg, #00FF87, #00C8FF);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 25px;
+    font-weight: 700;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.container .logo .nameLogo {
+    border: 2px solid #00FF87;
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    padding: 2px;
+}
+.container .logo img {
+    /* width: 70px;
+    height: 70px; */
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    /* border: 1px solid red; */
+}
+.container nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+}
+.container nav ul li {
+    list-style: none;
+}
+.container nav ul li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 21px;
+    font-weight: 600;
+background: linear-gradient(90deg, #00FFB2, #0062FF);
+-webkit-background-clip: text;
+color: transparent;
+transition: text-decoration.5s ease-in-out;
+}
+.container nav ul li a:hover {
+    text-decoration: underline #f1f1f1;
+}
+.js-items {
+    padding: 21px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* padding: 10px 27px; */
+    /* background: linear-gradient(135deg, #2C3E50 0%, #4CA1AF 100%); */
+    background: linear-gradient(135deg, #2C3E50 0%, #4CA1AF 100%);  
+    margin-top: 110px;
+    /* border: 2px solid red; */
+    height: 500px;
+}
+
+
+.container-footer {
+    display: flex;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    background: linear-gradient(135deg, #2C3E50 0%, #4CA1AF 100%);
+}
+.container-footer .brand-intro .brandLogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+    background: linear-gradient(45deg, #00FF87, #00C8FF);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 25px;
+    font-weight: 700;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    filter: grayscale();
+    cursor: pointer;
+}
+.container-footer .brand-intro .brandLogo:hover {
+    filter: none;
+}
+.container-footer .brand-intro {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    margin-left: 21px;
+}
+.container-footer .brand-intro .brandLogo .brandProfile {
+    border: 2px solid #00FF87;
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    padding: 2px;
+}
+.container-footer .brand-intro .brandLogo .brandProfile img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.container-footer .brand-intro .brandInfo {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    width: 350px;
+    height: 150px;
+    line-height: 21px;
+    padding-top: 11px;
+    /* border: 1px solid red; */
+    
+}
+.container-footer .brand-intro .brandInfo p {
+    font-size: 16px;
+    color: #f1f1f1;
+}
+.container-footer .brandLinks {
+    width: 70%;
+    padding-top: 21px;
+    display: flex;
+    /* border: 1px solid red; */
+    justify-content: space-evenly;
+    /* flex-direction: ; */
+}
+.container-footer .link1, .link2, .link3, .link4 {
+    display: flex;
+    flex-direction: column;
+}
+.container-footer .link1 h3, .link2 h3, .link3 h3, .link4 h3 {
+background: linear-gradient(90deg, #00FFB2, #0062FF);
+-webkit-background-clip: text;
+color: transparent;
+text-decoration: none;
+text-transform: uppercase;
+font-size: 21px;
+font-weight: 600;
+margin-bottom: 11px;
+}
+.container-footer .link1 a, .link2 a, .link3 a, .link4 a {
+color: #f1f1f1;
+text-decoration: none;
+text-transform: capitalize;
+font-size: 17px;
+font-weight: 400;
+line-height: 33px;
+}
+.container-footer .link1 a:hover, .link2 a:hover, .link3 a:hover, .link4 a:hover {
+background: linear-gradient(90deg, #00FFB2, #0062FF);
+-webkit-background-clip: text;
+color: transparent;
+text-decoration: underline #f1f1f1;
+}
